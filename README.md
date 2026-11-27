@@ -8,5 +8,4 @@ Currently exploring and building expertise in:
 - 👯 Open to collaborating on open-source projects in real-time data, embeddings, and AI-powered pipelines
 - 💬 Always happy to discuss data engineering, knowledge retrieval, cloud integrations, and global travel-tech solutions
 - 📫 You can reach me right here on GitHub or via LinkedIn
-- 😄 Pronouns: He/Him
 - ⚡Fun fact: My travel goals compile better than my code sometimes. 😭😂
